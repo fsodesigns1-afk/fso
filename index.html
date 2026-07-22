@@ -164,28 +164,29 @@
            
           </div>
           <div class="project-rail reveal" id="projectRail">
-            <article class="project-card">
+            <article class="project-card" data-category="industrial">
               <img src="IMAGE 01.png" alt="Private villa project" />
               <div class="project-info">
-                <span>Industrail Project</span>
+                <span>Industrial Project</span>
                 <h3>Coastal Villa</h3>
               </div>
             </article>
-            <article class="project-card">
+          
+            <article class="project-card" data-category="residential">
               <img src="IMAGE 06.png" alt="Boutique office project" />
               <div class="project-info">
                 <span>Residential Project</span>
                 <h3>Studio House</h3>
               </div>
             </article>
-            <article class="project-card">
+            <article class="project-card" data-category="commercial">
               <img src="IMAGE 03.png" alt="Luxury retail project" />
               <div class="project-info">
                 <span>Commercial Project</span>
                 <h3>Cliffside Retreat</h3>
               </div>
             </article>
-            <article class="project-card">
+            <article class="project-card" data-category="interior">
               <img src="IMAGE 04.png" alt="Luxury residence" />
               <div class="project-info">
                 <span>Interior Project</span>
@@ -308,8 +309,28 @@
       </div>
     </footer>
 
-    <button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+   <button class="back-top" id="backTop">↑</button>
 
-    <script src="script.js"></script>
-  </body>
+<div id="gallery" class="gallery">
+    <div class="gallery-overlay"></div>
+
+    <span class="close-gallery">&times;</span>
+
+    <button class="gallery-btn prev">&#10094;</button>
+
+    <div class="gallery-content">
+        <img id="galleryImage">
+
+        <div class="gallery-info">
+            <h2 id="galleryTitle"></h2>
+            <p id="galleryCounter"></p>
+        </div>
+    </div>
+
+    <button class="gallery-btn next">&#10095;</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
 </html>

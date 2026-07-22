@@ -203,3 +203,97 @@ backTop?.addEventListener("click", () =>
     behavior: "smooth",
   })
 );
+const gallery = document.getElementById("gallery");
+const galleryImage = document.getElementById("galleryImage");
+const closeGallery = document.querySelector(".close-gallery");
+const prevBtn = document.querySelector(".gallery-btn.prev");
+const nextBtn = document.querySelector(".gallery-btn.next");
+
+let galleryImages = [];
+let currentIndex = 0;
+
+function openGallery(images,index){
+    galleryImages = images;
+    currentIndex = index;
+    galleryImage.src = galleryImages[currentIndex];
+    gallery.classList.add("show");
+}
+
+function showImage(index){
+
+    if(index<0)
+        index = galleryImages.length-1;
+
+    if(index>=galleryImages.length)
+        index = 0;
+
+    currentIndex = index;
+    galleryImage.src = galleryImages[currentIndex];
+}
+
+nextBtn.onclick=()=>showImage(currentIndex+1);
+prevBtn.onclick=()=>showImage(currentIndex-1);
+
+closeGallery.onclick=()=>{
+    gallery.classList.remove("show");
+};
+
+gallery.onclick=(e)=>{
+    if(e.target===gallery)
+        gallery.classList.remove("show");
+};
+
+document.addEventListener("keydown",(e)=>{
+
+    if(!gallery.classList.contains("show"))
+        return;
+
+    if(e.key==="ArrowRight")
+        showImage(currentIndex+1);
+
+    if(e.key==="ArrowLeft")
+        showImage(currentIndex-1);
+
+    if(e.key==="Escape")
+        gallery.classList.remove("show");
+});
+
+const cards = document.querySelectorAll(".project-card");
+
+cards.forEach(card=>{
+
+    let timer;
+
+    card.addEventListener("click",function(){
+
+        timer=setTimeout(()=>{
+
+            const img=this.querySelector("img").src;
+
+            openGallery([img],0);
+
+        },250);
+
+    });
+
+    card.addEventListener("dblclick",function(){
+
+        clearTimeout(timer);
+
+        const category=this.dataset.category;
+
+        const categoryCards=document.querySelectorAll(
+            `.project-card[data-category="${category}"]`
+        );
+
+        const images=[];
+
+        categoryCards.forEach(c=>{
+            images.push(c.querySelector("img").src);
+        });
+
+        openGallery(images,0);
+
+    });
+
+});
