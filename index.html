@@ -15,6 +15,9 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
+    <noscript>
+      <style>.reveal { opacity: 1 !important; transform: none !important; }</style>
+    </noscript>
   </head>
   <body>
     <div class="scroll-progress" id="scrollProgress"></div>
@@ -33,7 +36,7 @@
       </nav>
       <div class="nav-actions">
         <a class="btn btn-outline" href="#contact">Start a Project</a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
       </div>
@@ -161,39 +164,64 @@
               <p class="eyebrow">Featured projects</p>
               <h2>Selected work with a strong sense of place.</h2>
             </div>
-           
+            <div class="rail-nav">
+              <button class="rail-btn" id="railPrev" type="button" aria-label="Scroll projects left">←</button>
+              <button class="rail-btn" id="railNext" type="button" aria-label="Scroll projects right">→</button>
+            </div>
+          </div>
+          <div class="project-filters" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="industrial">Industrial</button>
+            <button class="filter-btn" type="button" data-filter="residential">Residential</button>
+            <button class="filter-btn" type="button" data-filter="commercial">Commercial</button>
+            <button class="filter-btn" type="button" data-filter="interior">Interior</button>
           </div>
           <div class="project-rail reveal" id="projectRail">
             <article class="project-card" data-category="industrial">
-              <img src="IMAGE 01.png" alt="Private villa project" />
+              <button class="card-media" type="button" aria-label="View Coastal Villa photo">
+                <img src="IMAGE 01.png" alt="Private villa project" />
+                <span class="card-view">View Photo</span>
+              </button>
               <div class="project-info">
                 <span>Industrial Project</span>
                 <h3>Coastal Villa</h3>
+                <button class="view-category" type="button">View all Industrial →</button>
               </div>
             </article>
-          
             <article class="project-card" data-category="residential">
-              <img src="IMAGE 06.png" alt="Boutique office project" />
+              <button class="card-media" type="button" aria-label="View Studio House photo">
+                <img src="IMAGE 06.png" alt="Boutique office project" />
+                <span class="card-view">View Photo</span>
+              </button>
               <div class="project-info">
                 <span>Residential Project</span>
                 <h3>Studio House</h3>
+                <button class="view-category" type="button">View all Residential →</button>
               </div>
             </article>
             <article class="project-card" data-category="commercial">
-              <img src="IMAGE 03.png" alt="Luxury retail project" />
+              <button class="card-media" type="button" aria-label="View Cliffside Retreat photo">
+                <img src="IMAGE 03.png" alt="Luxury retail project" />
+                <span class="card-view">View Photo</span>
+              </button>
               <div class="project-info">
                 <span>Commercial Project</span>
                 <h3>Cliffside Retreat</h3>
+                <button class="view-category" type="button">View all Commercial →</button>
               </div>
             </article>
             <article class="project-card" data-category="interior">
-              <img src="IMAGE 04.png" alt="Luxury residence" />
+              <button class="card-media" type="button" aria-label="View Garden Court photo">
+                <img src="IMAGE 04.png" alt="Luxury residence" />
+                <span class="card-view">View Photo</span>
+              </button>
               <div class="project-info">
                 <span>Interior Project</span>
                 <h3>Garden Court</h3>
+                <button class="view-category" type="button">View all Interior →</button>
               </div>
             </article>
-            
+
           </div>
         </div>
       </section>
@@ -311,12 +339,12 @@
 
    <button class="back-top" id="backTop">↑</button>
 
-<div id="gallery" class="gallery">
+<div id="gallery" class="gallery" role="dialog" aria-modal="true" aria-label="Project image viewer">
     <div class="gallery-overlay"></div>
 
-    <span class="close-gallery">&times;</span>
+    <button class="close-gallery" type="button" aria-label="Close gallery">&times;</button>
 
-    <button class="gallery-btn prev">&#10094;</button>
+    <button class="gallery-btn prev" type="button" aria-label="Previous image">&#10094;</button>
 
     <div class="gallery-content">
         <img id="galleryImage">
@@ -327,7 +355,7 @@
         </div>
     </div>
 
-    <button class="gallery-btn next">&#10095;</button>
+    <button class="gallery-btn next" type="button" aria-label="Next image">&#10095;</button>
 </div>
 
 <script src="script.js"></script>
