@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FSO Designs | Luxury Architecture Studio</title>
+    <meta
+      name="description"
+      content="FSO Designs delivers refined architecture, interiors, planning, and project delivery with a luxury-led studio approach."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <noscript>
+      <style>.reveal { opacity: 1 !important; transform: none !important; }</style>
+    </noscript>
+  </head>
+  <body>
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <header class="nav" id="nav">
+      <a class="logo" href="#top" aria-label="FSO Designs home">
+        <img src="logo.png" alt="FSO Designs" class="logo-img" />
+      </a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#team">Our Team</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="btn btn-outline" href="#contact">Start a Project</a>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" id="home">
+        <div class="hero-slides" id="heroSlides">
+          <article class="hero-slide active" data-title="Crafted for the modern estate" data-copy="Architecture and interiors shaped with precision, calm, and timeless materiality.">
+            <img src="IMAGE 01.png" alt="Luxury architectural exterior" />
+          </article>
+          <article class="hero-slide" data-title="Design that leads with light" data-copy="From private residences to cultural spaces, we build experiences that feel effortless from the first glance.">
+            <img src="IMAGE 02.png" alt="Sunlit contemporary interior" />
+          </article>
+          <article class="hero-slide" data-title="Detailing without compromise" data-copy="Every line, surface, and opening is resolved with an eye for long-term beauty and durability.">
+            <img src="IMAGE 03.png" alt="Minimal luxury residence" />
+          </article>
+          <article class="hero-slide" data-title="A studio for enduring spaces" data-copy="We shape residences, commercial developments, and institutional environments with quiet confidence.">
+            <img src="IMAGE 04.png" alt="Private architecture gallery" />
+          </article>
+          <article class="hero-slide" data-title="Built to be remembered" data-copy="The strongest architecture feels as natural now as it will years from today.">
+            <img src="IMAGE 05.png" alt="Modern luxury architecture detail" />
+          </article>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+          <p class="eyebrow">Luxury architecture studio</p>
+          <h1 id="heroTitle">Crafted for the modern estate</h1>
+          <p class="hero-copy" id="heroCopy">Architecture and interiors shaped with precision, calm, and timeless materiality.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#projects">Explore Projects</a>
+            <a class="btn btn-outline" href="#about">Our Studio</a>
+          </div>
+          <div class="hero-controls">
+            <button class="hero-control" id="heroPrev" aria-label="Previous slide">←</button>
+            <div class="hero-dots" id="heroDots"></div>
+            <button class="hero-control" id="heroNext" aria-label="Next slide">→</button>
+          </div>
+          <div class="progress-wrap">
+            <div class="progress-bar" id="heroProgress"></div>
+          </div>
+        </div>
+        <div class="hero-scroll">Scroll</div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow">About us</p>
+              <h2>Architecture that feels both <span>elevated</span> and deeply lived in.</h2>
+            </div>
+          </div>
+          <div class="about-grid">
+            <div class="about-media reveal">
+              <img src="IMAGE 07.png" alt="Studio team reviewing plans" />
+            </div>
+            <div class="about-copy reveal">
+              <p>FSO Designs is a design-led studio rooted in clarity, craft, and calm. Our work spans elegant homes, cultural buildings, boutique hospitality, and tailored commercial environments across India and beyond.</p>
+              <p>We balance architectural rigor with hospitality-driven detail, allowing every project to feel spacious, intentional, and timeless.</p>
+              <div class="stats">
+                <div class="stat-card">
+                  <strong class="count" data-target="120">0</strong>
+                  <span>Projects Delivered</span>
+                </div>
+                <div class="stat-card">
+                  <strong class="count" data-target="25">0</strong>
+                  <span>Years Experience</span>
+                </div>
+                <div class="stat-card">
+                  <strong class="count" data-target="14">0</strong>
+                  <span>Design Awards</span>
+                </div>
+                <div class="stat-card">
+                  <strong class="count" data-target="100">0</strong>
+                  <span>Client Satisfaction</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="services">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow">Services</p>
+              <h2>Full-spectrum design from concept to handover.</h2>
+            </div>
+          </div>
+          <div class="service-grid">
+            <article class="service-card reveal">
+              <h3>Architecture</h3>
+              <p>Residential, hospitality, and institutional architecture shaped with precision and calm.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3>Interior Design</h3>
+              <p>Layered interiors with luxurious materiality, flow, and enduring character.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3>Planning & Approval</h3>
+              <p>Regulatory strategy and planning support that keeps projects moving smoothly.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3>Construction Support</h3>
+              <p>On-site coordination and project delivery oversight from concept through completion.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3>3D Visualization</h3>
+              <p>Immersive design communication for clients, consultants, and approvals.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3>Turnkey Projects</h3>
+              <p>Integrated design and delivery for clients who want one trusted studio partner.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow">Featured projects</p>
+              <h2>Selected work with a strong sense of place.</h2>
+            </div>
+            <div class="rail-nav">
+              <button class="rail-btn" id="railPrev" type="button" aria-label="Scroll projects left">←</button>
+              <button class="rail-btn" id="railNext" type="button" aria-label="Scroll projects right">→</button>
+            </div>
+          </div>
+          <div class="project-filters" role="tablist" aria-label="Filter projects by category">
+            <button class="filter-btn active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="industrial">Industrial</button>
+            <button class="filter-btn" type="button" data-filter="residential">Residential</button>
+            <button class="filter-btn" type="button" data-filter="commercial">Commercial</button>
+            <button class="filter-btn" type="button" data-filter="interior">Interior</button>
+          </div>
+          <div class="project-rail reveal" id="projectRail">
+            <article class="project-card" data-category="industrial">
+              <button class="card-media" type="button" aria-label="View Coastal Villa photo">
+                <img src="IMAGE 01.png" alt="Private villa project" />
+                <span class="card-view">View Photo</span>
+              </button>
+              <div class="project-info">
+                <h3>Industrial Project</h3>
+                <button class="view-category" type="button">View all Industrial →</button>
+              </div>
+            </article>
+            <article class="project-card" data-category="residential">
+              <button class="card-media" type="button" aria-label="View Studio House photo">
+                <img src="IMAGE 06.png" alt="Boutique office project" />
+                <span class="card-view">View Photo</span>
+              </button>
+              <div class="project-info">
+                <h3>Residential Project</h3>
+                
+                <button class="view-category" type="button">View all Residential →</button>
+              </div>
+            </article>
+            <article class="project-card" data-category="residential">
+  <button class="card-media" type="button" aria-label="View beach house photo">
+    <img src="IMAGE 08.png" alt="Short description of the photo" />
+    <span class="card-view">View Photo</span>
+  </button>
+  <div class="project-info">
+    <h3>Residential Project</h3>
+    
+    <button class="view-category" type="button">View all Residential →</button>
+  </div>
+</article>
+            <article class="project-card" data-category="commercial">
+              <button class="card-media" type="button" aria-label="View Cliffside Retreat photo">
+                <img src="IMAGE 03.png" alt="Luxury retail project" />
+                <span class="card-view">View Photo</span>
+              </button>
+              <div class="project-info">
+                <h3>Commercial Project</h3>
+                <button class="view-category" type="button">View all Commercial →</button>
+              </div>
+            </article>
+            <article class="project-card" data-category="interior">
+              <button class="card-media" type="button" aria-label="View Garden Court photo">
+                <img src="IMAGE 04.png" alt="Luxury residence" />
+                <span class="card-view">View Photo</span>
+              </button>
+              <div class="project-info">
+                <h3>Interior Project</h3>
+                
+                <button class="view-category" type="button">View all Interior →</button>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="team">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow">Our team</p>
+              <h2>The people behind every <span>considered</span> design.</h2>
+            </div>
+          </div>
+          <div class="team-grid">
+            <article class="team-card reveal">
+              <div class="team-avatar">Pk</div>
+              <h3>Prabhakaran P</h3>
+              <span>Principal Architect</span>
+              <p>Founded the studio in 2001 and leads design direction and client vision across every project.</p>
+            </article>
+             <article class="team-card reveal">
+              <div class="team-avatar">GJ</div>
+              <h3>Gopinathan J</h3>
+              <span>Principal Architect</span>
+              <p>Founded the studio in 2001 and leads design direction and client vision across every project.</p>
+            </article>
+            <article class="team-card reveal">
+              <div class="team-avatar">GD</div>
+              <h3>Giridharan D</h3>
+              <span>Project Co-ordinator</span>
+              <p>Oversees interiors and materiality from concept through delivery.</p>
+            </article>
+            <article class="team-card reveal">
+              <div class="team-avatar">BG</div>
+              <h3>Bharath G</h3>
+              <span>Senior Architect</span>
+              <p>Manages planning, approvals, and site coordination across residential projects.</p>
+            </article>
+            <article class="team-card reveal">
+              <div class="team-avatar">KM</div>
+              <h3>Giridharan D</h3>
+              <span>3D Visualization Artist</span>
+              <p>Brings unbuilt spaces to life for clients, consultants, and approvals.</p>
+            </article>
+             <article class="team-card reveal">
+              <div class="team-avatar">BG</div>
+              <h3>Bharath G</h3>
+              <span>Project Manager</span>
+              <p>Keeps every project on schedule from handover to completion.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="wrap">
+          <div class="section-head reveal">
+            <div>
+              <p class="eyebrow">Contact</p>
+              <h2>Let’s begin your next architectural chapter.</h2>
+            </div>
+          </div>
+          <div class="contact-grid">
+            <form class="contact-form reveal" id="contactForm">
+              <div class="field">
+                <label for="name">Name</label>
+                <input id="name" name="name" required />
+              </div>
+              <div class="field">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="project">Project Type</label>
+                <input id="project" name="project" placeholder="Residence, hospitality, office..." />
+              </div>
+              <div class="field">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" required></textarea>
+              </div>
+              <button class="btn btn-gold" type="submit">Send Inquiry</button>
+            </form>
+            <div class="contact-card reveal">
+              <h3>Studio</h3>
+              <p>Chennai, India</p>
+              <p>+91 73973 87966</p>
+              <p>info@fsodesigns.com</p>
+              <a class="btn btn-outline" href="mailto:info@fsodesigns.com">Email the Studio</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap footer-inner">
+        <div>
+          <a class="logo" href="#top">
+            <span class="logo-text">FSO Designs</span>
+          </a>
+          <p>Luxury architecture and project management with calm sophistication.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <a href="#about">About</a>
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <a href="tel:+917397387966">+91 73973 87966</a>
+          <a href="mailto:info@fsodesigns.com">info@fsodesigns.com</a>
+        </div>
+      </div>
+    </footer>
+
+   <button class="back-top" id="backTop">↑</button>
+
+<div id="gallery" class="gallery" role="dialog" aria-modal="true" aria-label="Project image viewer">
+    <div class="gallery-overlay"></div>
+
+    <button class="close-gallery" type="button" aria-label="Close gallery">&times;</button>
+
+    <button class="gallery-btn prev" type="button" aria-label="Previous image">&#10094;</button>
+
+    <div class="gallery-content">
+        <img id="galleryImage">
+
+        <div class="gallery-info">
+            <h2 id="galleryTitle"></h2>
+            <p id="galleryCounter"></p>
+        </div>
+    </div>
+
+    <button class="gallery-btn next" type="button" aria-label="Next image">&#10095;</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
